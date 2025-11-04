@@ -9,7 +9,7 @@
   <p>
     <img src="https://img.shields.io/badge/💻-Développeur%20Fullstack-0F172A?style=for-the-badge" alt="Développeur Fullstack"/>
     <img src="https://img.shields.io/badge/🎨-Designer-3B82F6?style=for-the-badge" alt="Designer"/>
-    <img src="https://img.shields.io/badge/♿-Expert%20Accessibilité-FF6B35?style=for-the-badge" alt="Accessibilité"/>
+    <img src="https://img.shields.io/badge/♿-Accessibilité-FF6B35?style=for-the-badge" alt="Accessibilité"/>
   </p>
 </div>
 
