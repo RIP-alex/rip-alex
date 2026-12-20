@@ -1,89 +1,38 @@
-<div align="center">
+# Alexandre Rippling
 
-<h1>Alexandre</h1>
-<p><em>Développeur Fullstack | Architecture IoT & Cloud | Open Source Contributor</em></p>
+**Product builder no-code / low-code et IA**
+Conception, développement, design, accessibilité : de l'idée à l'outil livré.
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=FF6B35&width=600&height=45&lines=15+ans+d'expérience+(Marketing+%2B+Dev);Architecte+Système+Fullstack;IoT+•+Cloud+•+DevOps;Co-fondateur+KRYPT" alt="Typing Animation">
-</p>
+Lunéville (Lorraine, France) · télétravail ou présentiel
 
-</div>
+## À propos
 
----
+Je conçois et je fabrique des outils numériques, du besoin des utilisateurs à la mise en service. Quinze ans entre développement web attentif à l'accessibilité, design graphique, communication et gestion de projet m'ont appris à tenir ensemble l'architecture, le code, l'interface et le message.
 
-## 👨‍💻 À propos
+Je m'appuie sur le no-code, le low-code et l'IA générative pour automatiser et avancer vite, en relisant et en validant tout ce qui est livré.
 
-**Développeur Fullstack** avec 15 ans d'expérience professionniel transversale
+## Réalisations clés
 
-Je construis des systèmes complets de A à Z : du hardware (ESP32, capteurs) au Cloud (VPS, Docker, Kubernetes), en passant par les architectures backend (API REST, pipelines de données) et frontend (interfaces responsive modulaires).
+- **Application RH de gestion des formations** : conçue et développée seul, avec les équipes RH. Elle centralise le suivi des formations d'environ 50 salariés. C#, ASP.NET.
+- **Application de scan de codes-barres** : suivi en temps réel des passages de cartes du restaurant d'entreprise. Power Apps, Power Automate, double sauvegarde SharePoint et Excel.
+- **Station météo IoT accessible** : ESP32 et Flutter, conforme WCAG AA. Documentation complète dans [le dépôt du projet](https://github.com/VOTRE-PSEUDO/NOM-DU-DEPOT).
+- **Site [synapsoulmusic.com](https://synapsoulmusic.com)** : site de mon projet musical, créé avec Lovable (no-code et IA générative).
 
-**Spécialités :**
-- Architecture système & orchestration de projets complexes
-- IoT & Embedded Systems (ESP32, MQTT, capteurs)
-- DevOps & Cloud (Docker, Nginx, Linux, CI/CD)
-- Backend (Python/FastAPI, Node.js, bases de données temps réel)
-- Frontend (React, JavaScript natif, architecture modulaire)
+## Compétences
 
+- **Code** : C#, ASP.NET, JavaScript, PHP, SQL, MongoDB
+- **Low-code et données** : Power Apps, Power Automate, Power BI, Excel VBA, SharePoint
+- **Intelligence artificielle** : Claude, Gemini, Perplexity, IBM watsonx, Amazon Q. Code relu, résultats validés.
+- **Systèmes** : Linux, Docker, Microsoft 365
+- **Design et communication** : interfaces et supports attentifs à l'accessibilité, identité visuelle, print et numérique
 
----
+## Parcours en bref
 
-## 🛠️ Stack Technique
+- **CASI Lorraine, 2023 – 2026** : responsable communication et marketing (2023 – 2024), puis responsable de projet informatique (2024 – 2026)
+- **Licence Développeur informatique en alternance**, Metz Numeric School : 2e année validée
+- **Président puis bénévole de l'association Hurrikane Crew** : événements culturels et musicaux
 
-### Backend & API
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+## Me contacter
 
-### Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### DevOps & Infrastructure
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### IoT & Embedded
-![ESP32](https://img.shields.io/badge/ESP32-000000?style=for-the-badge&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
-
-### Bases de données
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF6?style=for-the-badge&logo=influxdb&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
----
-
-## 🚀 Projets Open Source
-
-### [Station Météo ESP32](https://github.com/rip-alex/ESP32_station_meteo)
-**Système IoT complet avec architecture Cloud production-ready**
-
-Architecture complète de A à Z :
-- 🔧 Hardware : ESP32 + DHT22 (température/humidité)
-- 📡 Pipeline : MQTT → Telegraf → InfluxDB
-- 🔌 Backend : Python FastAPI + API REST
-- 🎨 Frontend : Web App responsive avec palette dynamique selon température
-- ☁️ Infrastructure : Docker + Nginx sur VPS Fedora, sécurisé (Fail2Ban)
-
-**Highlights :**
-- ✅ Documentation complète (8 fichiers guides)
-- ✅ Installation en 10 min (QUICKSTART)
-- ✅ Architecture modulaire (chaque composant indépendant)
-- ✅ Production-ready (authentification, sécurité réseau, monitoring)
-
-![License](https://img.shields.io/badge/license-MIT-blue)
-![Docker](https://img.shields.io/badge/docker-ready-success)
-![Docs](https://img.shields.io/badge/docs-complete-green)
-
----
-
-## 📊 Statistiques GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rip-alex&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180" alt="GitHub Stat
+- [LinkedIn](https://www.linkedin.com/in/arippling)
+- [synapsoulmusic.com](https://synapsoulmusic.com)
